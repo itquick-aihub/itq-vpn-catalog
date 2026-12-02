@@ -1,23 +1,23 @@
 {
- "version": "0.1.31",
- "notes": "\u041d\u043e\u0432\u044b\u0435 \u0441\u043f\u043e\u0441\u043e\u0431\u044b \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u044f \u0438 \u0438\u0441\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u044f \u0441\u0442\u0430\u0431\u0438\u043b\u044c\u043d\u043e\u0441\u0442\u0438",
- "pub_date": "2026-12-01T18:24:47Z",
+ "version": "0.1.32",
+ "notes": "\u041f\u043e\u0434\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435 \u043d\u0430 Windows \u0436\u0434\u0451\u0442, \u043f\u043e\u043a\u0430 \u0441\u0438\u0441\u0442\u0435\u043c\u0430 \u043d\u0430\u043f\u0440\u0430\u0432\u0438\u0442 \u0442\u0440\u0430\u0444\u0438\u043a \u0432 VPN, \u0438 \u043d\u0435 \u043f\u0435\u0440\u0435\u0431\u0438\u0440\u0430\u0435\u0442 \u0441\u043f\u043e\u0441\u043e\u0431\u044b \u0437\u0440\u044f; \u043f\u043e\u043d\u044f\u0442\u043d\u044b\u0435 \u043f\u0440\u0438\u0447\u0438\u043d\u044b \u043e\u0448\u0438\u0431\u043e\u043a \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f",
+ "pub_date": "2026-12-02T21:54:44Z",
  "platforms": {
   "darwin-aarch64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS0psVVZrYXZ5NmxUSjdya1BPVXllaG9pUmFOWGNKVndjWXdPYTk3cmFmaVFja055amxtTDFUeTFYVEdTSzIwUmVmTk5aU3BBTnlmZC9YcDBHQ3BrdUJCeDJxbnlIaXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ4MzUxCWZpbGU6UmF0ZXhhIFZQTi5hcHAudGFyLmd6CmJGZVV1djlVR3d4aDJDc3diNXVkNmNVd1lKcjNjTk9LdUlIZklhKzNWK0drOGd0SGpwbEI0OFZYZk1GUTBmblRSbjNVcVFRaytweTB1ODJwVDVybENBPT0K",
-   "url": "https://github.com/itquick-aihub/itq-vpn-catalog/releases/download/v0.1.31/Ratexa-VPN-0.1.31-mac.app.tar.gz"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS0psVVZrYXZ5NnVNMFMxOVY5bTZYSTluS3FnWGxxK1dQK25MOStjOFM4VytkbjR3MzlMT1h5S0JlMmJVSHRFa2tYU1prK09CaUh0aXJ4Z3JxcGY2VVNOdzYwWm9tbGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ1Mjc3CWZpbGU6UmF0ZXhhIFZQTi5hcHAudGFyLmd6ClVieW10dkZNWnJ2djBFZlFSWWkxQ2Y4Q01Mc2JlMHE4STl5N1V6cFcwQWZSTkcrUnJDMTBraUZwNXZ2ZWFLUTF2WVlEYkVlRE1OUlJROTdzZVloOUNRPT0K",
+   "url": "https://github.com/itquick-aihub/itq-vpn-catalog/releases/download/v0.1.32/Ratexa-VPN-0.1.32-mac.app.tar.gz"
   },
   "darwin-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS0psVVZrYXZ5NmxUSjdya1BPVXllaG9pUmFOWGNKVndjWXdPYTk3cmFmaVFja055amxtTDFUeTFYVEdTSzIwUmVmTk5aU3BBTnlmZC9YcDBHQ3BrdUJCeDJxbnlIaXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ4MzUxCWZpbGU6UmF0ZXhhIFZQTi5hcHAudGFyLmd6CmJGZVV1djlVR3d4aDJDc3diNXVkNmNVd1lKcjNjTk9LdUlIZklhKzNWK0drOGd0SGpwbEI0OFZYZk1GUTBmblRSbjNVcVFRaytweTB1ODJwVDVybENBPT0K",
-   "url": "https://github.com/itquick-aihub/itq-vpn-catalog/releases/download/v0.1.31/Ratexa-VPN-0.1.31-mac.app.tar.gz"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS0psVVZrYXZ5NnVNMFMxOVY5bTZYSTluS3FnWGxxK1dQK25MOStjOFM4VytkbjR3MzlMT1h5S0JlMmJVSHRFa2tYU1prK09CaUh0aXJ4Z3JxcGY2VVNOdzYwWm9tbGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ1Mjc3CWZpbGU6UmF0ZXhhIFZQTi5hcHAudGFyLmd6ClVieW10dkZNWnJ2djBFZlFSWWkxQ2Y4Q01Mc2JlMHE4STl5N1V6cFcwQWZSTkcrUnJDMTBraUZwNXZ2ZWFLUTF2WVlEYkVlRE1OUlJROTdzZVloOUNRPT0K",
+   "url": "https://github.com/itquick-aihub/itq-vpn-catalog/releases/download/v0.1.32/Ratexa-VPN-0.1.32-mac.app.tar.gz"
   },
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS0psVVZrYXZ5NmhiYThIa2RBVHhUZ3pIR1JxSWFGd29kLzY2VFZjWUEySERWRzhGalUxTnlYRDVDbkZkZ0F3cGZjbDdocmswSWU4ZlNPVlV6MTNqbjFnUTc0V2NpVUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ4NTI3CWZpbGU6UmF0ZXhhIFZQTl8wLjEuMzFfeDY0LXNldHVwLmV4ZQpMeVpVOUIrM29xZjlybXlvdFJWVmFpR285alloRmtaZWtkUXRLVUJaK05SMHFZbXl6R1B3SW4yMHVsNGllNHZvdXZtRnpPRUxSbGNpSlZKUnFpZFlDUT09Cg==",
-   "url": "https://github.com/itquick-aihub/itq-vpn-catalog/releases/download/v0.1.31/Ratexa-VPN-0.1.31-x64-setup.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS0psVVZrYXZ5NmszZEVndHBuZ2t6WmI1NG9Edi9Ma1Yxa0FQZ0R2OVlRYmtsS2dqL1FWQWc2Qm5GbTdUclpDNmxVSFpqaVY2V1MybzZzczlBSS9XZ3FJUE5hbCtvWEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ1NDA1CWZpbGU6UmF0ZXhhIFZQTl8wLjEuMzJfeDY0LXNldHVwLmV4ZQpIeGY4cDdza1dYNjdMSGRNc1c0a0d6aHVjeitmUW1CcHF4dHZFLzhtN3BJWm1GREdRSmxCTXR0eEJYNUVCRHB4Kzk0bnpFUVhQbzNiVVFWSWJzU0lBdz09Cg==",
+   "url": "https://github.com/itquick-aihub/itq-vpn-catalog/releases/download/v0.1.32/Ratexa-VPN-0.1.32-x64-setup.exe"
   },
   "linux-x86_64-appimage": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS0psVVZrYXZ5NnVBVDVaYXpNNVRBYnJJUzN6TUpwOVdNS0psMVlkTTBxeFc0RUlSTC9leXZwaWlKYmJoVEtQelAwR2FlQ2oxYVI3cE1mQ2p5NHNTZHAyamNnRHZQNFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ5NDQyCWZpbGU6UmF0ZXhhIFZQTl8wLjEuMzFfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuMzEKdVM0eVFFUWFNSzhMZUFZSkJXYnpxY0VDbUo2UlVxR3orbUI4Vm9UUGhIbENDMHFMQmprcU5YQUJFWk9TM2U4NTRoWUxzOEM1MnZGUmU0WnhxdkVEQ2c9PQo=",
-   "url": "https://github.com/itquick-aihub/itq-vpn-catalog/releases/download/v0.1.31/Ratexa-VPN-0.1.31-x86_64.AppImage"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRS0psVVZrYXZ5NnJKYWJvY3RuS29iU0k2YWdoM1haUDJhb3I0QTY2NU5DWWh6Sno5N1U4czBCWnI5RlZrd21lSU1UUHJsckpsSFdFaTdPaGkxRXBlTE50UFpyRnZ6K2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ4NDMxCWZpbGU6UmF0ZXhhIFZQTl8wLjEuMzJfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuMzIKK1VyREd3N3VRekRlQlY2cUI5ekYzZXMyNHpydENKNzN3eGNQOVlpZ0xTc1pZWmUrU0hsMlJ5Qk5YcUVtSFFUVEdncU9lbEppR0VRaS96N1RVZVdYQkE9PQo=",
+   "url": "https://github.com/itquick-aihub/itq-vpn-catalog/releases/download/v0.1.32/Ratexa-VPN-0.1.32-x86_64.AppImage"
   }
  }
 }
